@@ -13,4 +13,4 @@ the architectural diagram for my application
 ![bpmn-conversation-supply-of-goods-to-retailers](https://github.com/AlexDrogba02/Business-link/assets/140149752/b7d768b1-8b89-4529-a280-731d8dc265c5)
 
 
-![this is an example of what my model would lool like on the architectural diagram](https://sparxsystems.com/resources/gallery/diagrams/images/bpmn-conversation-supply-of-goods-to-retailers.png)
+![bpmn-conversation-links-to-activities-and-events](https://github.com/AlexDrogba02/Business-link/assets/140149752/dfdce983-5b36-4664-856a-d6f60cac1f5a)
